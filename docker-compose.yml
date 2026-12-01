@@ -1,0 +1,12 @@
+services:
+  storyvault:
+    build: ./skill
+    restart: unless-stopped
+    environment:
+      BASE_URL: ${BASE_URL}              # public Funnel URL, e.g. https://nas.tailxxxx.ts.net
+      ALEXA_SKILL_ID: ${ALEXA_SKILL_ID}  # amzn1.ask.skill....
+    ports:
+      - "127.0.0.1:5000:5000"            # loopback only; Tailscale Funnel proxies to this
+    volumes:
+      - ./output:/stories:ro             # MP3s from the story builder
+      - ./data:/data                     # played-story state

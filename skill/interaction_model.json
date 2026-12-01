@@ -1,0 +1,29 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "story vault",
+      "intents": [
+        {"name": "PlayRandomIntent", "samples": ["play a story", "tell me a story", "read me a story", "another story", "another one", "play another story"]},
+        {"name": "SurpriseIntent", "samples": ["surprise me", "pick one for me", "anything"]},
+        {"name": "PlayCategoryIntent",
+         "slots": [{"name": "category", "type": "CATEGORY"}],
+         "samples": ["{category} stories", "play {category} stories", "play a {category} story", "tell me a {category} story", "a {category} story", "{category}"]},
+        {"name": "AMAZON.PauseIntent", "samples": []},
+        {"name": "AMAZON.ResumeIntent", "samples": []},
+        {"name": "AMAZON.NextIntent", "samples": []},
+        {"name": "AMAZON.StopIntent", "samples": []},
+        {"name": "AMAZON.CancelIntent", "samples": []},
+        {"name": "AMAZON.HelpIntent", "samples": []},
+        {"name": "AMAZON.FallbackIntent", "samples": []},
+        {"name": "AMAZON.NavigateHomeIntent", "samples": []}
+      ],
+      "types": [
+        {"name": "CATEGORY", "values": [
+          {"id": "ganesha", "name": {"value": "Ganesha", "synonyms": ["Ganesh", "Ganapati"]}},
+          {"id": "krishna", "name": {"value": "Krishna", "synonyms": ["Krishn"]}},
+          {"id": "hanuman", "name": {"value": "Hanuman", "synonyms": ["Hanumaan"]}}
+        ]}
+      ]
+    }
+  }
+}
