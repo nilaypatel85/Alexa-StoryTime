@@ -1,0 +1,26 @@
+{
+  "manifest": {
+    "publishingInformation": {
+      "locales": {
+        "en-US": {
+          "name": "epic bedtime",
+          "summary": "Indian mythology bedtime stories for kids.",
+          "description": "Indian mythology bedtime stories for kids.",
+          "examplePhrases": ["Alexa, open epic bedtime", "Alexa, ask epic bedtime for a Ganesha story", "Alexa, ask epic bedtime to surprise me"]
+        }
+      },
+      "isAvailableWorldwide": false,
+      "category": "KIDS_AND_FAMILY"
+    },
+    "apis": {
+      "custom": {
+        "endpoint": {
+          "uri": "https://synology.tailad0246.ts.net/alexa",
+          "sslCertificateType": "Trusted"
+        },
+        "interfaces": [{"type": "AUDIO_PLAYER"}]
+      }
+    },
+    "manifestVersion": "1.0"
+  }
+}

@@ -18,3 +18,10 @@ Flask + ASK SDK in Docker. Streams MP3s from `output/` (made by `build.py`) via 
 ## Behaviour
 "Open Epic Bedtime" / "play a story" / "surprise me": random story, no repeats until all heard (per user).
 "Ganesha stories": random from that category. Pause/resume (resumes at offset), next.
+
+## One-command Alexa setup (instead of console clicking)
+On any PC with Node: `npm i -g ask-cli`, `ask configure` (browser login), then from the repo root:
+`ask deploy --target skill-metadata --skill-id <your skill id>` (or omit `--skill-id` to create a new skill).
+This pushes `skill-package/` (model, Audio Player interface, endpoint). Edit the endpoint URL in
+`skill-package/skill.json` if your Funnel URL changes. Keep `skill-package/interactionModels/custom/en-US.json`
+in sync with `skill/interaction_model.json` (or delete the latter).
