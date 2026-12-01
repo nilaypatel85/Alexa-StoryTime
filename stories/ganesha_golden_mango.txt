@@ -1,0 +1,53 @@
+title: Ganesha and the Golden Mango
+category: ganesha
+music: music/bedtime_loop.mp3
+
+[sfx:conch]
+NARRATOR: Welcome to StoryVault. Tonight's story is called...
+[pause:400]
+NARRATOR: Ganesha and the Golden Mango.
+[pause:800]
+NARRATOR: High up on Mount Kailash, where the snow sparkles like sugar, lived Lord Shiva, Mother Parvati, and their two sons.
+[sfx:forest]
+NARRATOR: Kartikeya was fast and brave, and he rode a beautiful peacock. Ganesha was round and clever, with an elephant's head, and he rode... a tiny mouse named Mooshak.
+[pause:600]
+NARRATOR: One morning, the wise traveler Narada arrived, holding something that glowed.
+NARADA: Greetings! I have brought a golden mango. Whoever eats it will become the wisest in all the worlds.
+NARRATOR: Both brothers jumped up at once.
+KARTIKEYA: I want it!
+GANESHA: No, I want it!
+NARRATOR: But there was only one mango. So Lord Shiva smiled and made a rule.
+SHIVA: Whoever goes around the whole world three times, and comes back first... wins the mango.
+NARRATOR: Whoosh! Kartikeya leapt onto his peacock and zoomed into the sky, over oceans, over mountains, over deserts and forests.
+[pause:600]
+NARRATOR: Ganesha looked down at little Mooshak. Mooshak looked up at Ganesha.
+GANESHA: Hmm. Mooshak, you're a wonderful mouse... but you are not very fast.
+NARRATOR: So Ganesha sat down and thought.
+[pause:500]
+NARRATOR: And thought.
+[pause:500]
+NARRATOR: And thought some more.
+[pause:500]
+NARRATOR: Then his ears flapped and his eyes lit up.
+[sfx:elephant]
+NARRATOR: Ganesha stood up, folded his hands, and slowly walked around his mother and father. Once.
+[pause:400]
+NARRATOR: Twice.
+[pause:400]
+NARRATOR: Three times.
+[pause:500]
+NARRATOR: Mother Parvati was puzzled.
+PARVATI: Ganesha, my dear, what are you doing? You were supposed to go around the world!
+GANESHA: But Mother, you and Father are my whole world. So I just went around the world three times!
+NARRATOR: Lord Shiva laughed a big, warm laugh, and handed Ganesha the golden mango.
+[pause:600]
+NARRATOR: A little while later, Kartikeya came flying home, tired and dusty, and saw his brother happily munching.
+KARTIKEYA: Hey! How did you get back first?
+NARRATOR: And when Ganesha explained, even Kartikeya had to smile. His little brother really was the wisest of all.
+[pause:800]
+NARRATOR: And the lesson?
+[pause:400]
+NARRATOR: Being fast is good... but thinking carefully, and loving your family, is even better.
+[pause:600]
+NARRATOR: The end.
+[sfx:chime]
