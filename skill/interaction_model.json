@@ -1,7 +1,7 @@
 {
   "interactionModel": {
     "languageModel": {
-      "invocationName": "story vault",
+      "invocationName": "epic bedtime",
       "intents": [
         {"name": "PlayRandomIntent", "samples": ["play a story", "tell me a story", "read me a story", "another story", "another one", "play another story"]},
         {"name": "SurpriseIntent", "samples": ["surprise me", "pick one for me", "anything"]},

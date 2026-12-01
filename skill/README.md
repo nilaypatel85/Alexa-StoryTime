@@ -16,5 +16,5 @@ Flask + ASK SDK in Docker. Streams MP3s from `output/` (made by `build.py`) via 
 - Add a category folder under `output/` => also add it to the `CATEGORY` slot values in the model.
 
 ## Behaviour
-"Open StoryVault" / "play a story" / "surprise me": random story, no repeats until all heard (per user).
+"Open Epic Bedtime" / "play a story" / "surprise me": random story, no repeats until all heard (per user).
 "Ganesha stories": random from that category. Pause/resume (resumes at offset), next.
